@@ -1,15 +1,39 @@
 #!/bin/bash
 
-BACKUP_FILE="Backups/project_backup_$(date +%Y%m%d_%H%M%S).tar.gz"
+BACKUP_DIR="$HOME/DeveloperPortfolio_Backups"
+LOG_FILE="$BACKUP_DIR/backup.log"
 
-echo "Creating final project backup..."
+if [ "$#" -eq 0 ]; then
+    echo "ERROR: No folder specified."
+    echo "Usage: ./ShellScripts/backup.sh <folder>"
+    exit 1
+fi
 
-tar -czf "$BACKUP_FILE" README.md .gitignore Linux ShellScripts API Portfolio docs Screenshots
+if [ ! -d "$1" ]; then
+    echo "ERROR: Invalid folder: $1"
+    exit 1
+fi
 
-if [ $? -eq 0 ]; then
+SOURCE_PATH="$(cd "$1" && pwd)"
+SOURCE_PARENT="$(dirname "$SOURCE_PATH")"
+SOURCE_NAME="$(basename "$SOURCE_PATH")"
+
+mkdir -p "$BACKUP_DIR"
+
+TIMESTAMP=$(date +"%Y%m%d_%H%M%S")
+BACKUP_FILE="$BACKUP_DIR/${SOURCE_NAME}_backup_${TIMESTAMP}.tar.gz"
+
+echo "Creating backup of: $SOURCE_PATH"
+
+if tar -czf "$BACKUP_FILE" -C "$SOURCE_PARENT" "$SOURCE_NAME"; then
+    SIZE=$(du -h "$BACKUP_FILE" | awk '{print $1}')
+
     echo "Backup created successfully!"
-    echo "Location: $BACKUP_FILE"
+    echo "Filename: $(basename "$BACKUP_FILE")"
+    echo "Size: $SIZE"
+
+    echo "$(date): $(basename "$BACKUP_FILE") | Size: $SIZE" >> "$LOG_FILE"
 else
-    echo "Backup failed!"
+    echo "ERROR: Backup failed."
     exit 1
 fi
