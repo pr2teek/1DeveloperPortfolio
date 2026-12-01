@@ -73,3 +73,9 @@ GitHub: https://github.com/pr2teek
 ## 4. Live Portfolio Website
 ![Portfolio Website](Screenshots/website_demo.png)
 
+
+## 5. LinkedIn Profile
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
+
+## 6. LinkedIn Skills
+![LinkedIn Skills](Screenshots/linkedin_skills.png)
