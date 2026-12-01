@@ -2,9 +2,9 @@
 
 BACKUP_FILE="Backups/project_backup_$(date +%Y%m%d_%H%M%S).tar.gz"
 
-echo "Creating project backup..."
+echo "Creating final project backup..."
 
-tar -czf "$BACKUP_FILE" README.md Linux ShellScripts API Portfolio Screenshots
+tar -czf "$BACKUP_FILE" README.md .gitignore Linux ShellScripts API Portfolio docs Screenshots
 
 if [ $? -eq 0 ]; then
     echo "Backup created successfully!"
