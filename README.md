@@ -79,3 +79,10 @@ GitHub: https://github.com/pr2teek
 
 ## 6. LinkedIn Skills
 ![LinkedIn Skills](Screenshots/linkedin_skills.png)
+
+## GitHub Repository Structure
+
+The screenshot below shows the complete project structure hosted on GitHub.
+
+![GitHub Repository Structure](Screenshots/github_repo_structure.png)
+
