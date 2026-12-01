@@ -2,24 +2,57 @@
 
 **Beginner Developer Ecosystem Portfolio – Semester 1 Capstone**
 
-This project demonstrates my understanding of Linux commands, shell scripting, API integration, Git, GitHub, and web development.
+A practical project demonstrating skills in command-line operations, Bash scripting, Python, REST APIs, Git, GitHub, HTML and CSS.
 
 ## Project Structure
 
-1. **Linux/** – Linux system information and command outputs.
-2. **ShellScripts/** – Shell scripts for system information and backups.
-3. **API/** – GitHub API and JSONPlaceholder API exercises.
-4. **Portfolio/** – Resume, learning roadmap, and profile information.
-5. **Screenshots/** – Screenshots demonstrating project completion.
+- Linux/ - System information script and generated report
+- ShellScripts/ - Automated backup script
+- API/ - JSONPlaceholder and GitHub API exercises
+- Portfolio/ - Personal portfolio website and learning roadmap
+- Backups/ - Compressed project backups
+- Screenshots/ - Project execution evidence
 
 ## Technologies Used
 
-- macOS Terminal
-- Git and GitHub
+- macOS Terminal and Unix commands
 - Bash scripting
-- HTML and CSS
+- Python 3
 - REST APIs
+- JSON
+- Git and GitHub
+- HTML5 and CSS3
+
+## Main Features
+
+1. System information collection
+2. Automated compressed backups
+3. REST API data retrieval
+4. GitHub profile and repository retrieval
+5. Responsive personal portfolio website
+
+## Running the Scripts
+
+System information:
+`./Linux/sysinfo.sh`
+
+Backup:
+`./ShellScripts/backup.sh`
+
+JSONPlaceholder API:
+`python3 API/fetch_posts.py`
+
+GitHub profile:
+`python3 API/github_profile.py`
+
+GitHub repositories:
+`python3 API/github_repos.py`
+
+Portfolio website:
+Open `Portfolio/index.html` in a browser.
 
 ## Author
 
 Prateek Yadav
+
+GitHub: https://github.com/pr2teek

@@ -1,9 +1,7 @@
-# Python
+.DS_Store
 __pycache__/
 *.pyc
-
-# Environment variables
 .env
-
-# macOS system files
-.DS_Store
+.venv/
+venv/
+*.log
