@@ -56,3 +56,20 @@ Open `Portfolio/index.html` in a browser.
 Prateek Yadav
 
 GitHub: https://github.com/pr2teek
+
+---
+
+# Project Screenshots
+
+## 1. System Information
+![System Information](Screenshots/sysinfo_demo.png)
+
+## 2. Automated Backup
+![Backup Script](Screenshots/backup_demo.png)
+
+## 3. API Integration
+![API Integration](Screenshots/api_demo.png)
+
+## 4. Live Portfolio Website
+![Portfolio Website](Screenshots/website_demo.png)
+
