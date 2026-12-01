@@ -86,3 +86,10 @@ The screenshot below shows the complete project structure hosted on GitHub.
 
 ![GitHub Repository Structure](Screenshots/github_repo_structure.png)
 
+
+## GitHub Repository Structure
+
+The screenshot below shows the complete project structure hosted on GitHub.
+
+![GitHub Repository Structure](Screenshots/github_repo_structure.png)
+
